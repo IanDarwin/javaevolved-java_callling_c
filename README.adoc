@@ -1,7 +1,16 @@
 = Calling C from Java, not vice versa
 
-Oldway uses traditional Java Native Interface (JNI).
+`oldway/` uses traditional Java Native Interface (JNI).
 
-Newway uses newer Java Foreign Function and Memory API (FFM, similar to FFI on other platforms).
+`newway/` uses newer Java Foreign Function and Memory API (FFM, similar to FFI on other platforms).
+
+== Running the demo
 
 This is built using Java 25.
+
+To run it: 
+
+* Make sure your system has an up-to-date JDK, the C compiler used to build your JDK, and the `make` build tool.
+In a pinch you can do without `make` if you are handy with command-line invocations; just do what `make` would do.
+* If you want to run the `oldway` version, find where the JNI include files are on your system, and update the INCLUDES line in oldway/Makefile.
+* Then just do `make run` in the top level, or in either subdirectory to run just that one.

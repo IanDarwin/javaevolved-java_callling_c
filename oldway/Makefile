@@ -1,3 +1,4 @@
+# You will have to adjust this!!
 INCLUDES = -I /usr/local/jdk-21/include -I /usr/local/jdk-21/include/openbsd
 
 run:	libhello-jni.so CallCFromJava.java
