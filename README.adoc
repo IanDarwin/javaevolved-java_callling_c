@@ -3,3 +3,5 @@
 Oldway uses traditional Java Native Interface (JNI).
 
 Newway uses newer Java Foreign Function and Memory API (FFM, similar to FFI on other platforms).
+
+This is built using Java 25.
